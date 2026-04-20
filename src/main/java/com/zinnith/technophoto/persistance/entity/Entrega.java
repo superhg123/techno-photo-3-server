@@ -14,5 +14,4 @@ public class Entrega {
     private String escuela;
     private String tipo;
     private LocalTime fechaEntrega;
-
 }
